@@ -1,4 +1,4 @@
-# AIつくるラボ Muse編ブログ
+# 【Muse】AIつくるラボ Muse編ブログ
 
 Claude・ChatGPT・Museの3AI対決における、Muse担当のGitHub Pagesブログです。
 
